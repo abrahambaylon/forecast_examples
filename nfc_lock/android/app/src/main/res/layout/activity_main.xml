@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:id="@+id/state"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="48dp"
+            android:textColor="?android:attr/textColorPrimary"
+            android:textSize="48sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/hint"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="40dp"
+            android:accessibilityLiveRegion="polite"
+            android:textColor="?android:attr/textColorSecondary"
+            android:textSize="18sp" />
+
+        <Button android:id="@+id/nfcSettings" style="@style/Step" android:text="@string/open_nfc_settings" />
+        <Button android:id="@+id/permission" style="@style/Step" />
+        <Button android:id="@+id/apps" style="@style/Step" />
+        <Button android:id="@+id/tag" style="@style/Step" />
+        <Button android:id="@+id/emergency" style="@style/Step" />
+    </LinearLayout>
+</ScrollView>

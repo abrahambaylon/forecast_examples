@@ -1,0 +1,427 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0C0BEFC49F31E71BD25F5944 /* CandadoApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1BCA24D8BB123A36CF5E308 /* CandadoApp.swift */; };
+		3DBF93841F700E8BB4399620 /* LockState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 452BF749E0E1721CD7CB5308 /* LockState.swift */; };
+		56DE7684907D3022E12EAE15 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 430289284C2D53C4062D3821 /* ContentView.swift */; };
+		7F030A58C71F2A143A957FD4 /* LockModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A40D575D1A9B0D4D1A06540B /* LockModel.swift */; };
+		B4C263958CA5953DF1A026FE /* TagReader.swift in Sources */ = {isa = PBXBuildFile; fileRef = B42A97ED3F6EB815C2B0BE8B /* TagReader.swift */; };
+		CBA19BE186D9B97E35BA1184 /* LockStateTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51F19A06E39F86FCB095BCD0 /* LockStateTests.swift */; };
+		FBC049DC5F3E184111A58C82 /* LockState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 452BF749E0E1721CD7CB5308 /* LockState.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		430289284C2D53C4062D3821 /* ContentView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		452BF749E0E1721CD7CB5308 /* LockState.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LockState.swift; sourceTree = "<group>"; };
+		51F19A06E39F86FCB095BCD0 /* LockStateTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LockStateTests.swift; sourceTree = "<group>"; };
+		66CB8AD956F49D7AF602143E /* Candado.entitlements */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.entitlements; path = Candado.entitlements; sourceTree = "<group>"; };
+		9D89D3E0F8C5BD7D0D31F0C0 /* Candado.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Candado.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A1BCA24D8BB123A36CF5E308 /* CandadoApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CandadoApp.swift; sourceTree = "<group>"; };
+		A40D575D1A9B0D4D1A06540B /* LockModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LockModel.swift; sourceTree = "<group>"; };
+		B42A97ED3F6EB815C2B0BE8B /* TagReader.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = TagReader.swift; sourceTree = "<group>"; };
+		ECA6D9DF0A4F63A02BECA15C /* CandadoTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CandadoTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		6E5CD8EC4E69B63B49CB61AB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F68E0C71D268CE48AA7B8BC7 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		328B482D06866E90A6DD2514 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				9D89D3E0F8C5BD7D0D31F0C0 /* Candado.app */,
+				ECA6D9DF0A4F63A02BECA15C /* CandadoTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		38B4D077B6E3A2C79B9EBAB2 /* Candado */ = {
+			isa = PBXGroup;
+			children = (
+				A1BCA24D8BB123A36CF5E308 /* CandadoApp.swift */,
+				430289284C2D53C4062D3821 /* ContentView.swift */,
+				A40D575D1A9B0D4D1A06540B /* LockModel.swift */,
+				452BF749E0E1721CD7CB5308 /* LockState.swift */,
+				B42A97ED3F6EB815C2B0BE8B /* TagReader.swift */,
+				66CB8AD956F49D7AF602143E /* Candado.entitlements */,
+			);
+			name = Candado;
+			path = Candado;
+			sourceTree = "<group>";
+		};
+		66DC1DDCF6D9B52A64A35D9C /* CandadoTests */ = {
+			isa = PBXGroup;
+			children = (
+				51F19A06E39F86FCB095BCD0 /* LockStateTests.swift */,
+			);
+			name = CandadoTests;
+			path = CandadoTests;
+			sourceTree = "<group>";
+		};
+		7A4CDD6446ECF4EC76F98AF7 = {
+			isa = PBXGroup;
+			children = (
+				328B482D06866E90A6DD2514 /* Products */,
+				38B4D077B6E3A2C79B9EBAB2 /* Candado */,
+				66DC1DDCF6D9B52A64A35D9C /* CandadoTests */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		932A43204DE472767E943CEF /* CandadoTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 33FC36A06AF85DDD79F5677D /* Build configuration list for PBXNativeTarget "CandadoTests" */;
+			buildPhases = (
+				D8847FE0FF8CC050B79B16F2 /* Sources */,
+				F68E0C71D268CE48AA7B8BC7 /* Frameworks */,
+				4F5DCFFEFA953C07343AE7E6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = CandadoTests;
+			productName = CandadoTests;
+			productReference = ECA6D9DF0A4F63A02BECA15C /* CandadoTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		EDA261FA8785C1500158DEEB /* Candado */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D9ED2FD1B61BF02608687FA0 /* Build configuration list for PBXNativeTarget "Candado" */;
+			buildPhases = (
+				7D8C0F3467710A6AAE084DB7 /* Sources */,
+				6E5CD8EC4E69B63B49CB61AB /* Frameworks */,
+				AB05BD9ED3A16581FCFEACE0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Candado;
+			productName = Candado;
+			productReference = 9D89D3E0F8C5BD7D0D31F0C0 /* Candado.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		6D42A97BA27BBE797B99DC9E /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 925CA33F4CB59525D30983B8 /* Build configuration list for PBXProject "Candado" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 7A4CDD6446ECF4EC76F98AF7;
+			minimizedProjectReferenceProxies = 0;
+			preferredProjectObjectVersion = 100;
+			productRefGroup = 328B482D06866E90A6DD2514 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				EDA261FA8785C1500158DEEB /* Candado */,
+				932A43204DE472767E943CEF /* CandadoTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		4F5DCFFEFA953C07343AE7E6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AB05BD9ED3A16581FCFEACE0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		7D8C0F3467710A6AAE084DB7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0C0BEFC49F31E71BD25F5944 /* CandadoApp.swift in Sources */,
+				56DE7684907D3022E12EAE15 /* ContentView.swift in Sources */,
+				7F030A58C71F2A143A957FD4 /* LockModel.swift in Sources */,
+				FBC049DC5F3E184111A58C82 /* LockState.swift in Sources */,
+				B4C263958CA5953DF1A026FE /* TagReader.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D8847FE0FF8CC050B79B16F2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CBA19BE186D9B97E35BA1184 /* LockStateTests.swift in Sources */,
+				3DBF93841F700E8BB4399620 /* LockState.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		03B360A13204E2584554FE2F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		6852C90C4BDDFDF44C97FA85 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		7280F17C7FC7F8CEDE5231A5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = Candado/Candado.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NFCReaderUsageDescription = "Para leer el tag que abre y cierra el candado.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.candado.nfc;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		95CE51D4E009CC5B2BF13A91 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = Candado/Candado.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NFCReaderUsageDescription = "Para leer el tag que abre y cierra el candado.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.candado.nfc;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		B421ABD81B059E54DF3962AB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.candado.nfc.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		E6B6356431BA39137FBC9A5C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.candado.nfc.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		33FC36A06AF85DDD79F5677D /* Build configuration list for PBXNativeTarget "CandadoTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B421ABD81B059E54DF3962AB /* Release */,
+				E6B6356431BA39137FBC9A5C /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		925CA33F4CB59525D30983B8 /* Build configuration list for PBXProject "Candado" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6852C90C4BDDFDF44C97FA85 /* Debug */,
+				03B360A13204E2584554FE2F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D9ED2FD1B61BF02608687FA0 /* Build configuration list for PBXNativeTarget "Candado" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				95CE51D4E009CC5B2BF13A91 /* Release */,
+				7280F17C7FC7F8CEDE5231A5 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 6D42A97BA27BBE797B99DC9E /* Project object */;
+}

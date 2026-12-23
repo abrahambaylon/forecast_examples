@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Candado</string>
+    <string name="service_description">Detecta qué app se abre para taparla mientras el candado está cerrado. No lee el contenido de la pantalla ni envía datos.</string>
+
+    <string name="state_unlocked">Abierto</string>
+    <string name="state_locked">Cerrado</string>
+    <string name="hint_setup">Completa los tres pasos para empezar.</string>
+    <string name="hint_unlocked">Acerca el teléfono al tag para bloquear tus apps.</string>
+    <string name="hint_locked">Acerca el teléfono al tag para desbloquear.</string>
+    <string name="hint_pairing">Acerca ahora el tag que quieres usar.</string>
+    <string name="hint_nfc_off">El NFC está apagado. Enciéndelo para usar el tag.</string>
+    <string name="hint_no_nfc">Este teléfono no tiene NFC.</string>
+    <string name="hint_locked_no_service">El permiso está desactivado: las apps no se están bloqueando.</string>
+
+    <string name="open_nfc_settings">Encender NFC</string>
+    <string name="step_permission">1. Activar el permiso de accesibilidad</string>
+    <string name="step_permission_done">1. Permiso activado</string>
+    <string name="step_apps">2. Elegir apps</string>
+    <plurals name="step_apps_done">
+        <item quantity="one">2. %d app elegida</item>
+        <item quantity="other">2. %d apps elegidas</item>
+    </plurals>
+    <string name="step_tag">3. Vincular tag</string>
+    <string name="step_tag_done">3. Tag vinculado (tocar para cambiarlo)</string>
+    <string name="cancel_pairing">Cancelar vinculación</string>
+
+    <string name="permission_title">Permiso de accesibilidad</string>
+    <string name="permission_body">Candado lo usa solo para saber qué app se abre y taparla si la has bloqueado. No lee la pantalla ni envía datos.\n\nEn la lista, entra en Candado y actívalo.</string>
+    <string name="go_to_settings">Ir a Ajustes</string>
+    <string name="cancel">Cancelar</string>
+
+    <plurals name="emergency">
+        <item quantity="one">Abrir sin el tag (queda %d)</item>
+        <item quantity="other">Abrir sin el tag (quedan %d)</item>
+    </plurals>
+    <string name="emergency_title">¿Abrir sin el tag?</string>
+    <string name="emergency_body">Gasta una apertura de emergencia. No se recuperan.</string>
+    <string name="emergency_confirm">Abrir</string>
+
+    <string name="msg_locked">Candado cerrado</string>
+    <string name="msg_unlocked">Candado abierto</string>
+    <string name="msg_paired">Tag vinculado</string>
+    <string name="msg_paired_not_written">Tag vinculado. Como no se pudo escribir en él o ya tenía contenido, abre Candado antes de acercarlo.</string>
+    <string name="msg_wrong_tag">Este no es tu tag</string>
+    <string name="msg_not_paired">Primero vincula un tag</string>
+    <string name="msg_random_id">Este tag cambia de identificador en cada lectura. Usa otro, por ejemplo un NTAG213.</string>
+    <string name="msg_not_ready">Antes de cerrar, activa el permiso y elige al menos una app</string>
+
+    <string name="picker_title">Apps que se bloquean</string>
+    <string name="blocked_title">App bloqueada</string>
+    <string name="blocked_body">%s está cerrada con candado. Acerca el teléfono al tag para abrirla.</string>
+    <string name="blocked_body_open_app">%s está cerrada con candado. Abre Candado y acerca el tag.</string>
+    <string name="go_home">Volver al inicio</string>
+</resources>
